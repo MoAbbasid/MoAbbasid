@@ -1,7 +1,7 @@
 ![image](https://github.com/MoAbbasid/MoAbbasid/assets/109457597/6678bd5b-9acf-48f0-8808-7bc7713d6050)
 ## Hi there 👋, 
 I dabble in Fullstack development and Machine Learning/AI <br>
-⚡ My favourite languages are GO and Python, <br>
+⚡ I work mainly in Python and Go, <br>
 🔭 Currently developing and finetuning Vision models for specific tasks, <br>
 🌱 Also building an llm from scratch.
 <!--
